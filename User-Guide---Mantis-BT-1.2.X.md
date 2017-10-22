@@ -19,3 +19,13 @@ If no custom fields are configured in Mantis BT, the plugin configuration page d
 ![Default configuration view](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/config_default_1_2_X.png)
 
 To create new custom fields in Mantis BT, go to page Manage > Manage Custom Fields and click the **New Custom Field** button after indicating the name of this new custom field. Once clicked, a new configuration page is opened as shown below:
+![Custom field configuration page](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/config_custom_field_1_2_X.png)
+
+> Two points of attention about custom fields configuration:
+> * Please verify that each custom field is associated to the projects where you want to use the plugin.
+> * Please verify that each custom field is displayed at the right issue state.
+Otherwise you won't be able to change their values and/or see their value on the plugin pages.
+
+Once you created some custom fields in MantisBT, we are able to select them in the plugin configuration page as shown below:
+
+
