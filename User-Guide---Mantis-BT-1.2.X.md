@@ -29,3 +29,5 @@ Otherwise you won't be able to change their values and/or see their value on the
 Once you created some custom fields in MantisBT, we are able to select them in the plugin configuration page as shown below:
 ![Custom fields selection](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/config_select_custom_field_1_2_X.png)
 
+# Usage
+**TBD**
