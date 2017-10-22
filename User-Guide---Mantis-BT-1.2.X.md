@@ -15,3 +15,4 @@ The plugin configuration page allows you to select:
 * the management threshold required to configure the status thresholds used in the analysis page of the plugin
 
 If no custom fields are configured in Mantis BT, the plugin configuration page displays by default the message "No string custom field found" as shown below:
+![Default configuration view](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/config_default_1_2_X.png)
