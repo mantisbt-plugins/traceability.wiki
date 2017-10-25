@@ -45,3 +45,9 @@ Otherwise you won't be able to see any analysis results.
 
 ## Requirements traceability matrix
 Go to Traceability > To Requirements to get the requirements traceability matrix as shown below:
+![Requirements traceability](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/traceability_toreq_1_2_X.png)
+
+You could filter the traceability matrix by project, product version, issue identifier, issue handler, and requirement identifier.
+
+## Tests traceability matrix
+Go to Traceability > To Tests to get the tests traceability matrix as shown below:
