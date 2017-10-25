@@ -51,3 +51,6 @@ You could filter the traceability matrix by project, product version, issue iden
 
 ## Tests traceability matrix
 Go to Traceability > To Tests to get the tests traceability matrix as shown below:
+![Tests traceability](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/traceability_totest_1_2_X.png)
+
+You could filter the traceability matrix by project, product version, issue identifier, issue handler, and test identifier.
