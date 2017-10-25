@@ -30,4 +30,5 @@ Once you created some custom fields in MantisBT, we are able to select them in t
 ![Custom fields selection](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/config_select_custom_field_1_2_X.png)
 
 # Usage
-**TBD**
+## Update requirement / test identifiers
+You can edit the custom fields value for requirement / test identifiers from the view issue details as shown below:
