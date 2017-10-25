@@ -32,3 +32,7 @@ Once you created some custom fields in MantisBT, we are able to select them in t
 # Usage
 ## Update requirement / test identifiers
 You can edit the custom fields value for requirement / test identifiers from the view issue details as shown below:
+![Issue custom fields](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/issue_custom_field_1_2_X.png)
+
+## Traceability analysis
+Go to Traceability > Analysis to get the analysis result available for your projects as shown below:
