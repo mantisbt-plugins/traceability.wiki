@@ -36,3 +36,12 @@ You can edit the custom fields value for requirement / test identifiers from the
 
 ## Traceability analysis
 Go to Traceability > Analysis to get the analysis result available for your projects as shown below:
+![Traceability analysis example](https://github.com/mantisbt-plugins/traceability/blob/master/wiki/traceability_analysis_1_2_X.png)
+
+> Two points of attention about traceability analysis:
+> * Please verify the project filter settings in order to view the correct analysis results
+> * Please verify that the project you want to analyse as a correct roadmap (under Roadmap menu)
+Otherwise you won't be able to see any analysis results.
+
+## Requirements traceability matrix
+Go to Traceability > To Requirements to get the requirements traceability matrix as shown below:
